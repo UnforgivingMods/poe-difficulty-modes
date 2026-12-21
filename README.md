@@ -113,6 +113,7 @@ the Gateway compiles `Server/DifficultyModesMod.cs` when it loads, so there is n
 | `mod.json` | The mod's manifest (id `difficultymodes`, version, compatible LocalExile versions). |
 | `settings.json` | Declares the `difficulty` setting and the two custom multipliers. |
 | `Server/DifficultyModesMod.cs` | The server script: the difficulty presets, the `/difficulty` and `/set` commands, and the stat hand-over that scales monsters. |
+| `icon.png` | The mod's icon (256 × 256 PNG), shown in Waypoint's mod lists and on the mod page. |
 | `README.md` | This file. |
 
 ## How it works
