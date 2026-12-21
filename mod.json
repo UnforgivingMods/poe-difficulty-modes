@@ -1,0 +1,16 @@
+{
+  "id": "difficultymodes",
+  "name": "PoE Difficulty Modes",
+  "description": "5 difficulty presets (Easy, Normal, Hard, Brutal, Insane) and a custom one that scale every hostile monster's health and damage.",
+  "author": "Unforgiving Mods",
+  "version": "1.0.0",
+  "compatibleClientVersions": [
+    "0.8.0-beta",
+    "0.9.0-beta",
+    "0.9.1-beta"
+  ],
+  "kind": "feature",
+  "depends": [],
+  "leagues": "all",
+  "enabled": true
+}
