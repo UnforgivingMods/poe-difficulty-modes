@@ -31,7 +31,8 @@ Works in every league (Standard and league characters alike), needs no client mo
 
 1. Copy this folder into your LocalExile's `Mods/Binaries/` folder so that it becomes
    `Mods/Binaries/difficultymodes/` next to `LocalExile.exe` (or in your LocalExile checkout). It must hold
-   `mod.json`, `settings.json` and `Server/DifficultyModesMod.cs`.
+   `mod.json`, `settings.json` and the mod's script `DifficultyModesMod.cs` — in `Server/` in the repository,
+   at the folder's top level when extracted from the release zip (the Gateway loads either place).
    From the release zip: extract it into `Mods/Binaries/difficultymodes/`.
 2. Start the game as usual (`LocalExile.exe`, or `scripts/dev/live.ps1` in a checkout). A Gateway that is already
    running loads the new folder by itself within a second; the chat and the Gateway's log (`[mods]`) say so.
@@ -170,7 +171,7 @@ game's **Game** module (listed in `depends` in `mod.json`), which every game ser
 |---|---|
 | `mod.json` | The mod's manifest (id `difficultymodes`, version, compatible LocalExile versions, the `Game` dependency). |
 | `settings.json` | Declares the `difficulty` setting, the two custom multipliers and the two Pain Mode settings, with the conditions for when Waypoint shows them. |
-| `Server/DifficultyModesMod.cs` | The server script: the difficulty presets, the `/difficulty`, `/set`, `/enable`, `/disable` and `/pain` commands, the stat hand-over that scales monsters, and the Pain Mode heal on player death. |
+| `Server/DifficultyModesMod.cs` (`DifficultyModesMod.cs` in the release zip) | The server script: the difficulty presets, the `/difficulty`, `/set`, `/enable`, `/disable` and `/pain` commands, the stat hand-over that scales monsters, and the Pain Mode heal on player death. |
 | `icon.png` | The mod's icon (256 × 256 PNG), shown in Waypoint's mod lists and on the mod page. |
 | `README.md` | This file. |
 
